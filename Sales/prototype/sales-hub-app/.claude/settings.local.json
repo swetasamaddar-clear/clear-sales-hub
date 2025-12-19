@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "allow": [
+      "Skill(frontend-design:frontend-design)",
+      "Bash(cd /Users/swetasamaddar/Desktop/my-brain/PRD\\\\ Space/Sales/prototype/sales-hub-app && npm run dev:*)",
+      "Bash(cat:*)",
+      "Bash(curl:*)",
+      "Bash(grep:*)",
+      "Bash(cd:*)",
+      "Bash(node -p:*)",
+      "Bash(wc:*)"
+    ]
+  }
+}
