@@ -92,7 +92,9 @@ Sales Hub is a comprehensive revenue intelligence platform that combines best-in
     npm run dev
     ```
 
-2.  Open [http://localhost:3001](http://localhost:3001) in your browser.
+2.  Open the application:
+    -   **Local:** [http://localhost:3001](http://localhost:3001)
+    -   **Public Access (ngrok):** [https://sanda-formulaic-rhonda.ngrok-free.dev](https://sanda-formulaic-rhonda.ngrok-free.dev) (if the tunnel is running)
 
 ### Seed Data
 
